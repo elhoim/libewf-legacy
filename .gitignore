@@ -161,6 +161,7 @@ stamp-h[1-9]
 /tests/ewf_test_filename
 /tests/ewf_test_glob
 /tests/ewf_test_handle
+/tests/ewf_test_handle_errors
 /tests/ewf_test_hash_sections
 /tests/ewf_test_hash_values
 /tests/ewf_test_header_sections
@@ -170,6 +171,7 @@ stamp-h[1-9]
 /tests/ewf_test_legacy
 /tests/ewf_test_media_values
 /tests/ewf_test_metadata
+/tests/ewf_test_mfdata
 /tests/ewf_test_notify
 /tests/ewf_test_open_close
 /tests/ewf_test_read
@@ -178,6 +180,7 @@ stamp-h[1-9]
 /tests/ewf_test_read_delta
 /tests/ewf_test_read_write
 /tests/ewf_test_read_write_delta
+/tests/ewf_test_round_trip
 /tests/ewf_test_section
 /tests/ewf_test_sector_range
 /tests/ewf_test_seek
@@ -188,6 +191,16 @@ stamp-h[1-9]
 /tests/ewf_test_single_file_tree
 /tests/ewf_test_single_files
 /tests/ewf_test_support
+/tests/ewf_test_tools_byte_size_string
+/tests/ewf_test_tools_digest_hash
+/tests/ewf_test_tools_ewfinput
+/tests/ewf_test_tools_export_handle
+/tests/ewf_test_tools_guid
+/tests/ewf_test_tools_imaging_handle
+/tests/ewf_test_tools_info_handle
+/tests/ewf_test_tools_single_files
+/tests/ewf_test_tools_system_string
+/tests/ewf_test_tools_verification_handle
 /tests/ewf_test_truncate
 /tests/ewf_test_write
 /tests/ewf_test_write_chunk
