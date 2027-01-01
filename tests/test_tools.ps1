@@ -1,6 +1,6 @@
 # Tests tools functions and types.
 
-$ToolsTests = ""
+$ToolsTests = "byte_size_string digest_hash ewfinput export_handle guid imaging_handle info_handle single_files system_string verification_handle"
 $OptionSets = "" -split " "
 
 . .\test_functions.ps1

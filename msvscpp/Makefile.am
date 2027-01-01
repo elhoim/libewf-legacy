@@ -15,6 +15,7 @@ MSVSCPP_FILES = \
 	ewf_test_filename/ewf_test_filename.vcproj \
 	ewf_test_glob/ewf_test_glob.vcproj \
 	ewf_test_handle/ewf_test_handle.vcproj \
+	ewf_test_handle_errors/ewf_test_handle_errors.vcproj \
 	ewf_test_hash_sections/ewf_test_hash_sections.vcproj \
 	ewf_test_hash_values/ewf_test_hash_values.vcproj \
 	ewf_test_header_sections/ewf_test_header_sections.vcproj \
@@ -24,11 +25,13 @@ MSVSCPP_FILES = \
 	ewf_test_legacy/ewf_test_legacy.vcproj \
 	ewf_test_media_values/ewf_test_media_values.vcproj \
 	ewf_test_metadata/ewf_test_metadata.vcproj \
+	ewf_test_mfdata/ewf_test_mfdata.vcproj \
 	ewf_test_notify/ewf_test_notify.vcproj \
 	ewf_test_read/ewf_test_read.vcproj \
 	ewf_test_read_io_handle/ewf_test_read_io_handle.vcproj \
 	ewf_test_read_write/ewf_test_read_write.vcproj \
 	ewf_test_read_write_delta/ewf_test_read_write_delta.vcproj \
+	ewf_test_round_trip/ewf_test_round_trip.vcproj \
 	ewf_test_section/ewf_test_section.vcproj \
 	ewf_test_sector_range/ewf_test_sector_range.vcproj \
 	ewf_test_seek/ewf_test_seek.vcproj \
@@ -39,6 +42,16 @@ MSVSCPP_FILES = \
 	ewf_test_single_file_tree/ewf_test_single_file_tree.vcproj \
 	ewf_test_single_files/ewf_test_single_files.vcproj \
 	ewf_test_support/ewf_test_support.vcproj \
+	ewf_test_tools_byte_size_string/ewf_test_tools_byte_size_string.vcproj \
+	ewf_test_tools_digest_hash/ewf_test_tools_digest_hash.vcproj \
+	ewf_test_tools_ewfinput/ewf_test_tools_ewfinput.vcproj \
+	ewf_test_tools_export_handle/ewf_test_tools_export_handle.vcproj \
+	ewf_test_tools_guid/ewf_test_tools_guid.vcproj \
+	ewf_test_tools_imaging_handle/ewf_test_tools_imaging_handle.vcproj \
+	ewf_test_tools_info_handle/ewf_test_tools_info_handle.vcproj \
+	ewf_test_tools_single_files/ewf_test_tools_single_files.vcproj \
+	ewf_test_tools_system_string/ewf_test_tools_system_string.vcproj \
+	ewf_test_tools_verification_handle/ewf_test_tools_verification_handle.vcproj \
 	ewf_test_truncate/ewf_test_truncate.vcproj \
 	ewf_test_write/ewf_test_write.vcproj \
 	ewf_test_write_chunk/ewf_test_write_chunk.vcproj \

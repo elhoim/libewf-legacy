@@ -1,6 +1,6 @@
 # Tests library functions and types.
 
-$LibraryTests = "bit_stream checksum chunk_data chunk_table compression date_time date_time_values deflate empty_block error file_entry filename hash_sections hash_values huffman_tree io_handle media_values notify read_io_handle sector_range segment_table single_files write_io_handle"
+$LibraryTests = "bit_stream checksum chunk_data chunk_table compression date_time date_time_values deflate empty_block error file_entry filename handle_errors hash_sections hash_values huffman_tree io_handle media_values mfdata notify read_io_handle round_trip sector_range segment_table single_files write_io_handle"
 $LibraryTestsWithInput = "handle read seek support"
 $OptionSets = "" -split " "
 
